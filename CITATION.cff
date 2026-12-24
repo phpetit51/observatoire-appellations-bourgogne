@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Merci de citer ce jeu de données comme suit."
+type: dataset
+title: "Les appellations de Bourgogne : 84 AOC, leurs textes et leur hiérarchie"
+version: "1.5"
+date-released: 2026-12-23
+doi: 10.5281/zenodo.25579880
+url: "https://vitaceae.fr/observatoire/droit-rural-du-foncier-viticole/appellations-bourgogne/"
+license: CC-BY-4.0
+authors:
+  - family-names: Petit
+    given-names: Philippe
+    affiliation: "Observatoire VITACEAE"
+    orcid: "https://orcid.org/0009-0000-9388-6370"
